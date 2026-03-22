@@ -1,0 +1,2 @@
+Hello My Name Sofian Hidayat and This is my AI Website Portfolio
+--Thankyou for coming---
